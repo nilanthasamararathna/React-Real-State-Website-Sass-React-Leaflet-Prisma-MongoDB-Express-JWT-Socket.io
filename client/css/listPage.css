@@ -1,0 +1,11 @@
+.listPage {
+  display: flex;
+  height: 100%;
+}
+.listPage .listContainer {
+  flex: 3;
+}
+.listPage .mapContainer {
+  flex: 2;
+  background-color: #fcf5f3;
+}
